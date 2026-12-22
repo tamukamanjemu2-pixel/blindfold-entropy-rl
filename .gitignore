@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs / editors
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Notebooks / checkpoints
+.ipynb_checkpoints/
+checkpoints/
+*.ckpt
+*.pkl
+
+# Generated experiment outputs (keep directory placeholders)
+results/*
+!results/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# Logs / temporary files
+*.log
+.env

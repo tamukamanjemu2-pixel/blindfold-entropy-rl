@@ -1,0 +1,8 @@
+jax[cuda12]
+brax
+mujoco
+mujoco-mjx
+optax
+flax
+matplotlib
+numpy
