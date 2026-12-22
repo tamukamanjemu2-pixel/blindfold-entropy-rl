@@ -1,5 +1,7 @@
 # blindfold-entropy-rl
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tamukamanjemu2-pixel/blindfold-entropy-rl/blob/main/colab_runner.ipynb)
+
 A compact, reproducible JAX/Brax experiment combining two ideas from Mirco Mutti's 2025 work on generalization and robustness in reinforcement learning:
 
 1. **Observation masking ("blindfolding")** — *"Blindfolded Experts Generalize Better: Insights from Robotic Manipulation and Videogames"* (NeurIPS 2025 Oral): zeroing out selected observation dimensions during training to discourage overfitting to brittle or high-frequency sensory channels.
