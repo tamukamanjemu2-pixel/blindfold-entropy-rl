@@ -8,6 +8,7 @@ Reinforcement learning experiment scaffold built with JAX, Brax, MuJoCo/MJX, Fla
 
 ```text
 blindfold-entropy-rl/
+├── colab_runner.ipynb # Starter Google Colab GPU notebook
 ├── requirements.txt   # JAX/CUDA, Brax, MuJoCo/MJX, Optax, Flax, Matplotlib, NumPy
 ├── src/
 │   ├── __init__.py
@@ -20,6 +21,12 @@ blindfold-entropy-rl/
 ```
 
 ## Setup
+
+### Google Colab
+
+Open `colab_runner.ipynb` in Colab with a GPU runtime. Because the repository is private, add a fine-grained GitHub token under Colab **Secrets** as `GITHUB_TOKEN` (or make the repo public) before running the clone cell. Outputs under `results/` and `figures/` are symlinked to `MyDrive/blindfold-entropy-rl/` for persistence.
+
+### Local
 
 ```bash
 python -m venv .venv
