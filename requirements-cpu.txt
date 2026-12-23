@@ -1,0 +1,10 @@
+# macOS / CPU local runs (Colab should use requirements.txt + T4 GPU).
+jax[cpu]>=0.10,<0.11
+jaxlib>=0.10,<0.11
+brax==0.14.2
+mujoco>=3.2.0,<4
+mujoco-mjx>=3.2.0,<4
+optax
+flax
+matplotlib
+numpy

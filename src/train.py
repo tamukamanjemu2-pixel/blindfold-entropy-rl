@@ -7,6 +7,7 @@ import time
 from pathlib import Path
 from typing import Dict, List, Sequence
 
+import src.jax_compat  # noqa: F401 — patch JAX before Brax PPO import
 import jax
 from brax import envs
 from brax.envs.wrappers import training

@@ -29,9 +29,12 @@ checkpoints/
 # Generated experiment outputs (keep directory placeholders)
 results/*
 !results/.gitkeep
+!results/eval_summary.json
 figures/*
 !figures/.gitkeep
+!figures/*.png
 
 # Logs / temporary files
 *.log
+MUJOCO_LOG.TXT
 .env
