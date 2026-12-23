@@ -33,6 +33,7 @@ results/*
 figures/*
 !figures/.gitkeep
 !figures/*.png
+!figures/*.gif
 
 # Logs / temporary files
 *.log

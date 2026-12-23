@@ -15,5 +15,5 @@ for condition in blindfold blindfold_entropy; do
 done
 
 PYTHONUNBUFFERED=1 "${PYTHON}" -u -m src.evaluate
-PYTHONUNBUFFERED=1 "${PYTHON}" -u -m src.plot
+PYTHONUNBUFFERED=1 "${PYTHON}" -u -m src.plot --gifs
 echo "Done. See results/eval_summary.json and figures/*.png"

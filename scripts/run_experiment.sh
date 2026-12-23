@@ -14,4 +14,4 @@ for condition in baseline blindfold blindfold_entropy; do
 done
 
 "${PYTHON}" -m src.evaluate
-"${PYTHON}" -m src.plot
+"${PYTHON}" -m src.plot --gifs
